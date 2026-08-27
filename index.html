@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edwin Lazo Camahuali — Candidato a la Alcaldía de Sincos</title>
+<meta name="description" content="Plan de Gobierno de Edwin Lazo Camahuali para la alcaldía del distrito de Sincos: dimensión social, económica, ambiental e institucional.">
+
+<!-- ============================================================
+  GUÍA RÁPIDA PARA COMPLETAR EL SITIO (léeme antes de publicar)
+  1. Buscar "REEMPLAZAR" en este archivo: son los puntos donde debes
+     poner fotos reales, enlaces y números.
+  2. Fotos: reemplaza los <div class="ph-frame"> por <img src="...">.
+     Sube las imágenes a /assets/img/ en el repositorio.
+  3. WhatsApp: cambia el número 51XXXXXXXXX (con código de país, sin +)
+     en el botón flotante y en la sección de contacto.
+  4. Facebook: cambia el href="#" del ícono de Facebook por tu página real.
+  5. Videos: reemplaza los iframes de YouTube (placeholder) por el ID real.
+  6. Documentos: sube los PDF a /assets/docs/ y actualiza los href.
+  7. Mapa: reemplaza el iframe de Google Maps con el "Insertar mapa" real
+     de tu ubicación (Google Maps > Compartir > Insertar un mapa).
+  8. Formulario de contacto: este formulario usa Formspree (gratis) como
+     ejemplo. Crea una cuenta en formspree.io, obtén tu endpoint y
+     reemplaza "https://formspree.io/f/REEMPLAZAR" en el <form>.
+     Si prefieres otro proveedor (Web3Forms, Netlify Forms), cambia
+     solo el atributo action.
+  9. Dominio personalizado: cuando compres edwinlcamahuali.com, crea un
+     archivo CNAME en la raíz del repo con el contenido:
+     edwinlcamahuali.com
+     y configura los registros DNS según la guía de GitHub Pages.
+============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ============ TOKENS ============ */
+  :root{
+    --stone:      #EDE7D8;   /* fondo general — piedra de puna, no crema clásico */
+    --stone-dark: #E2DAC4;
+    --ink:        #211E17;   /* texto principal */
+    --ink-soft:   #55503f;
+    --green:      #16362A;   /* verde montaña — color institucional principal */
+    --green-2:    #234a3a;
+    --gold:       #C99A3B;   /* maíz — acento principal */
+    --gold-light: #E7C879;
+    --adobe:      #8C3F2A;   /* adobe/ladrillo — acento secundario, uso puntual */
+    --paper:      #F7F3E8;
+    --line:       rgba(33,30,23,0.12);
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'Work Sans', sans-serif;
+
+    --radius: 4px;
+    --wrap: 1160px;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    font-family: var(--font-body);
+    background: var(--stone);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; }
+  .wrap{ max-width: var(--wrap); margin:0 auto; padding:0 24px; }
+  section{ padding: 88px 0; }
+  h1,h2,h3,h4{ font-family: var(--font-display); font-weight:600; line-height:1.12; }
+  .eyebrow{
+    font-family: var(--font-body); font-weight:600; font-size:.78rem;
+    letter-spacing:.14em; text-transform:uppercase; color: var(--adobe);
+    display:flex; align-items:center; gap:10px; margin-bottom:14px;
+  }
+  .eyebrow::before{ content:""; width:26px; height:2px; background: var(--adobe); display:inline-block; }
+  .section-head{ max-width: 640px; margin-bottom: 48px; }
+  .section-head h2{ font-size: clamp(1.7rem, 3vw, 2.5rem); color: var(--green); }
+  .section-head p{ margin-top:14px; color: var(--ink-soft); font-size:1.05rem; }
+  :focus-visible{ outline: 3px solid var(--adobe); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce){ *{ animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+
+  /* ============ TOPOGRAPHIC MOTIF (firma visual) ============ */
+  .contour-rule{
+    width:100%; height:14px; overflow:hidden; line-height:0;
+  }
+  .contour-rule svg{ width:100%; height:100%; display:block; }
+
+  /* ============ HEADER ============ */
+  header{
+    position: sticky; top:0; z-index:100;
+    background: var(--green); color: var(--paper);
+    border-bottom: 3px solid var(--gold);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 16px 24px; max-width: var(--wrap); margin:0 auto;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; font-family: var(--font-display); font-weight:600; font-size:1.15rem; }
+  .brand .mark{ width:38px; height:38px; flex:none; }
+  .brand small{ display:block; font-family:var(--font-body); font-weight:500; font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color: var(--gold-light); }
+  .nav-links{ display:flex; gap:30px; font-size:.92rem; font-weight:500; }
+  .nav-links a{ position:relative; padding:6px 0; }
+  .nav-links a::after{ content:""; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--gold); transition:width .25s ease; }
+  .nav-links a:hover::after{ width:100%; }
+  .nav-cta{
+    background: var(--gold); color: var(--green); font-weight:700; padding:10px 18px;
+    border-radius: var(--radius); font-size:.85rem; letter-spacing:.02em;
+  }
+  .burger{ display:none; background:none; border:0; color:var(--paper); cursor:pointer; }
+
+  @media (max-width: 880px){
+    .nav-links{
+      position:fixed; inset:64px 0 0 0; background: var(--green);
+      flex-direction:column; padding:32px 24px; gap:22px; font-size:1.1rem;
+      transform: translateX(100%); transition: transform .3s ease;
+    }
+    .nav-links.open{ transform: translateX(0); }
+    .burger{ display:block; }
+    .nav-cta{ order:99; align-self:flex-start; }
+  }
+
+  /* ============ HERO ============ */
+  .hero{
+    position: relative; background: var(--green); color: var(--paper);
+    padding: 100px 0 0; overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns: 1.15fr .85fr; gap:48px; align-items:center;
+    max-width: var(--wrap); margin:0 auto; padding: 0 24px 90px;
+  }
+  .hero .eyebrow{ color: var(--gold-light); }
+  .hero .eyebrow::before{ background: var(--gold-light); }
+  .hero h1{ font-size: clamp(2.4rem, 5vw, 3.6rem); }
+  .hero h1 .accent{ color: var(--gold); font-style:italic; font-weight:500; }
+  .hero p.lede{ margin-top:20px; font-size:1.15rem; color: rgba(247,243,232,.85); max-width:46ch; }
+  .hero-actions{ display:flex; gap:16px; margin-top:34px; flex-wrap:wrap; }
+  .btn{
+    display:inline-flex; align-items:center; gap:10px; padding:14px 26px;
+    border-radius: var(--radius); font-weight:600; font-size:.95rem;
+    border:2px solid transparent; cursor:pointer;
+  }
+  .btn-primary{ background: var(--gold); color: var(--green); }
+  .btn-primary:hover{ background: var(--gold-light); }
+  .btn-outline{ border-color: rgba(247,243,232,.4); color: var(--paper); }
+  .btn-outline:hover{ border-color: var(--paper); }
+
+  .hero-photo{ position:relative; }
+  .ph-frame{
+    aspect-ratio: 4/5; width:100%; border-radius: 6px;
+    background: linear-gradient(160deg, var(--green-2), #0e2118);
+    border: 3px solid var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    color: rgba(247,243,232,.55); text-align:center; font-size:.85rem; padding:20px;
+  }
+  .ph-frame span{ max-width: 20ch; }
+
+  .hero-topo{ position:absolute; inset:auto 0 0 0; opacity:.35; pointer-events:none; }
+
+  /* localities ticker */
+  .ticker{
+    background: var(--gold); color: var(--green); font-weight:700;
+    font-size:.85rem; letter-spacing:.04em; overflow:hidden; white-space:nowrap;
+    border-bottom: 3px solid var(--green);
+  }
+  .ticker-track{ display:inline-flex; gap:40px; padding:12px 0; animation: scroll-left 34s linear infinite; }
+  .ticker-track span{ display:inline-flex; align-items:center; gap:10px; }
+  .ticker-track span::before{ content:"◆"; font-size:.6rem; color: var(--adobe); }
+  @keyframes scroll-left{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+
+  /* ============ BIO ============ */
+  .bio{ background: var(--paper); }
+  .bio-grid{ display:grid; grid-template-columns: .8fr 1.2fr; gap:56px; align-items:center; }
+  .bio .ph-frame{ background: linear-gradient(160deg, var(--stone-dark), var(--stone)); border-color: var(--adobe); color: var(--ink-soft); aspect-ratio: 3/4; }
+  .bio blockquote{
+    font-family: var(--font-display); font-style:italic; font-size:1.3rem; color: var(--green);
+    border-left: 3px solid var(--gold); padding-left:20px; margin-top:22px;
+  }
+
+  /* ============ PLAN DE GOBIERNO ============ */
+  .plan{ background: var(--stone); }
+  .dim-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap:22px; }
+  .dim-card{
+    background: var(--paper); border:1px solid var(--line); border-radius:6px;
+    overflow:hidden;
+  }
+  .dim-head{
+    display:flex; align-items:center; gap:16px; padding:22px 24px; cursor:pointer;
+    background: var(--green); color: var(--paper);
+  }
+  .dim-card:nth-child(2) .dim-head{ background:#3B5A2E; }
+  .dim-card:nth-child(3) .dim-head{ background:#2C5A4A; }
+  .dim-card:nth-child(4) .dim-head{ background:#4A3A2C; }
+  .dim-icon{ width:34px; height:34px; flex:none; }
+  .dim-head h3{ font-size:1.15rem; }
+  .dim-head .num{ font-family:var(--font-body); font-size:.75rem; color: var(--gold-light); letter-spacing:.1em; }
+  .dim-head .chev{ margin-left:auto; transition: transform .25s ease; }
+  .dim-card.open .dim-head .chev{ transform: rotate(180deg); }
+  .dim-body{ max-height:0; overflow:hidden; transition: max-height .35s ease; }
+  .dim-card.open .dim-body{ max-height: 2400px; }
+  .dim-item{ padding:20px 24px; border-top:1px solid var(--line); }
+  .dim-item .tag{
+    display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.06em;
+    text-transform:uppercase; color: var(--adobe); margin-bottom:6px;
+  }
+  .dim-item h4{ font-size:1.02rem; color: var(--ink); font-weight:600; margin-bottom:6px; }
+  .dim-item p{ font-size:.92rem; color: var(--ink-soft); margin-bottom:4px; }
+  .dim-item .meta{ font-size:.88rem; color: var(--green); font-weight:600; margin-top:8px; }
+
+  @media (max-width: 880px){ .dim-grid{ grid-template-columns:1fr; } }
+
+  /* ============ LOCALIDADES / MAPA ============ */
+  .map-sec{ background: var(--green); color: var(--paper); }
+  .map-sec .section-head h2{ color: var(--paper); }
+  .map-sec .section-head p{ color: rgba(247,243,232,.75); }
+  .map-grid{ display:grid; grid-template-columns: .9fr 1.1fr; gap:48px; align-items:start; }
+  .loc-list{ display:grid; grid-template-columns: 1fr 1fr; gap:8px 24px; }
+  .loc-list li{
+    padding:10px 0; border-bottom:1px solid rgba(247,243,232,.15); font-size:.95rem;
+    display:flex; align-items:center; gap:10px;
+  }
+  .loc-list li::before{ content:""; width:6px; height:6px; border-radius:50%; background: var(--gold); flex:none; }
+  .map-embed{
+    aspect-ratio: 4/3; border-radius:6px; overflow:hidden; border: 3px solid var(--gold);
+    background: var(--green-2); display:flex; align-items:center; justify-content:center;
+    color: rgba(247,243,232,.6); text-align:center; padding:24px; font-size:.9rem;
+  }
+  .map-embed iframe{ width:100%; height:100%; border:0; }
+
+  /* ============ MULTIMEDIA ============ */
+  .media{ background: var(--paper); }
+  .tabs{ display:flex; gap:10px; margin-bottom:32px; }
+  .tab-btn{
+    padding:10px 20px; border-radius:999px; border:1px solid var(--line);
+    background:transparent; font-weight:600; font-size:.9rem; cursor:pointer; color: var(--ink-soft);
+  }
+  .tab-btn.active{ background: var(--green); color: var(--paper); border-color:var(--green); }
+  .tab-panel{ display:none; }
+  .tab-panel.active{ display:block; }
+  .photo-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:14px; }
+  .photo-grid .ph-frame{ aspect-ratio:1/1; border-color: var(--line); background: var(--stone); color: var(--ink-soft); font-size:.75rem; }
+  .video-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap:24px; }
+  .video-embed{ aspect-ratio:16/9; border-radius:6px; overflow:hidden; border:1px solid var(--line); }
+  .video-embed iframe{ width:100%; height:100%; border:0; }
+  @media (max-width: 880px){ .photo-grid{ grid-template-columns: repeat(2,1fr); } .video-grid{ grid-template-columns:1fr; } }
+
+  /* ============ DOCUMENTOS ============ */
+  .docs{ background: var(--stone); }
+  .doc-list{ display:grid; gap:14px; }
+  .doc-item{
+    display:flex; align-items:center; gap:18px; background: var(--paper);
+    border:1px solid var(--line); border-radius:6px; padding:18px 22px;
+  }
+  .doc-item .doc-icon{ width:38px; height:38px; flex:none; color: var(--adobe); }
+  .doc-item .doc-title{ font-weight:600; }
+  .doc-item .doc-desc{ font-size:.85rem; color: var(--ink-soft); }
+  .doc-item .doc-dl{
+    margin-left:auto; font-size:.85rem; font-weight:700; color: var(--green);
+    border:1px solid var(--green); border-radius: var(--radius); padding:8px 16px; flex:none;
+  }
+  .doc-item .doc-dl:hover{ background: var(--green); color: var(--paper); }
+
+  /* ============ CONTACTO ============ */
+  .contact{ background: var(--green); color: var(--paper); }
+  .contact .section-head h2{ color: var(--paper); }
+  .contact .section-head p{ color: rgba(247,243,232,.75); }
+  .contact-grid{ display:grid; grid-template-columns: 1.1fr .9fr; gap:48px; }
+  form{ display:grid; gap:16px; }
+  label{ font-size:.82rem; font-weight:600; letter-spacing:.03em; display:block; margin-bottom:6px; }
+  input, textarea{
+    width:100%; padding:13px 14px; border-radius: var(--radius); border:1px solid rgba(247,243,232,.3);
+    background: rgba(247,243,232,.06); color: var(--paper); font-family:var(--font-body); font-size:.95rem;
+  }
+  input::placeholder, textarea::placeholder{ color: rgba(247,243,232,.4); }
+  textarea{ min-height:130px; resize:vertical; }
+  .contact-side{ display:flex; flex-direction:column; gap:22px; }
+  .contact-card{
+    background: rgba(247,243,232,.06); border:1px solid rgba(247,243,232,.15);
+    border-radius:6px; padding:22px; display:flex; gap:16px; align-items:flex-start;
+  }
+  .contact-card .ic{ width:26px; height:26px; flex:none; color: var(--gold); }
+  .contact-card h4{ font-family:var(--font-body); font-size:.95rem; margin-bottom:4px; }
+  .contact-card p{ font-size:.88rem; color: rgba(247,243,232,.75); }
+  .social-row{ display:flex; gap:12px; }
+  .social-row a{
+    width:44px; height:44px; border-radius:50%; border:1px solid rgba(247,243,232,.3);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .social-row a:hover{ background: var(--gold); border-color: var(--gold); color: var(--green); }
+
+  /* ============ FOOTER ============ */
+  footer{ background: #0f2119; color: rgba(247,243,232,.7); padding:48px 0 28px; font-size:.85rem; }
+  .foot-grid{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px; margin-bottom:28px; }
+  .foot-grid .brand{ color: var(--paper); }
+  footer .foot-links{ display:flex; gap:22px; flex-wrap:wrap; }
+  .foot-bottom{ border-top:1px solid rgba(247,243,232,.12); padding-top:20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+
+  /* ============ WHATSAPP FLOTANTE ============ */
+  .wa-float{
+    position:fixed; right:22px; bottom:22px; width:58px; height:58px; border-radius:50%;
+    background:#25D366; display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 6px 18px rgba(0,0,0,.25); z-index:200;
+  }
+  .wa-float svg{ width:28px; height:28px; fill:#fff; }
+
+  @media (max-width: 880px){
+    .hero-grid, .bio-grid, .map-grid, .contact-grid{ grid-template-columns: 1fr; }
+    .hero-photo{ order:-1; max-width:280px; margin:0 auto; }
+    section{ padding:64px 0; }
+    .loc-list{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <nav class="nav">
+    <a href="#inicio" class="brand">
+      <svg class="mark" viewBox="0 0 40 40" fill="none"><path d="M2 30 L12 14 L18 22 L24 10 L38 30 Z" stroke="#C99A3B" stroke-width="2" stroke-linejoin="round" fill="none"/></svg>
+      <span>Edwin Lazo Camahuali<small>Sincos 2027–2030</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#quien-es">Quién es</a></li>
+      <li><a href="#propuestas">Propuestas</a></li>
+      <li><a href="#localidades">Localidades</a></li>
+      <li><a href="#multimedia">Multimedia</a></li>
+      <li><a href="#documentos">Documentos</a></li>
+      <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Abrir menú">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Candidato a la Alcaldía · Distrito de Sincos</p>
+      <h1>Un gobierno que camina <span class="accent">junto a Sincos</span>, cerro por cerro, anexo por anexo.</h1>
+      <p class="lede">Plan de gobierno construido desde 4 dimensiones — social, económica, ambiental e institucional — con metas claras al 2030 para Sincos, Aramachay, Llacuari, Chacrampa, Sallahuachac, Cruz Pampa y todos los centros poblados del distrito.</p>
+      <div class="hero-actions">
+        <a href="#propuestas" class="btn btn-primary">Ver plan de gobierno</a>
+        <!-- REEMPLAZAR número de WhatsApp -->
+        <a href="https://wa.me/51XXXXXXXXX" target="_blank" rel="noopener" class="btn btn-outline">Escríbeme por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- REEMPLAZAR por <img src="assets/img/edwin-lazo.jpg" alt="Edwin Lazo Camahuali"> -->
+      <div class="ph-frame"><span>Foto oficial de Edwin Lazo Camahuali (REEMPLAZAR)</span></div>
+    </div>
+  </div>
+  <div class="hero-topo" aria-hidden="true">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none" width="100%" height="90">
+      <path d="M0,90 C150,40 250,110 400,70 C550,30 650,100 800,60 C950,20 1050,90 1200,50 L1200,120 L0,120 Z" fill="rgba(201,154,59,0.18)"/>
+      <path d="M0,100 C180,60 300,115 450,85 C600,55 720,105 880,75 C1000,55 1100,95 1200,80 L1200,120 L0,120 Z" fill="rgba(247,243,232,0.08)"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ticker de localidades -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Sincos</span><span>Aramachay</span><span>Llacuari</span><span>Chacrampa</span><span>Challhuas</span>
+    <span>Sallahuachac</span><span>Cruz Pampa</span><span>Ipas</span><span>San Juan de Miraflores</span>
+    <span>Bellavista</span><span>Yuracancha</span>
+    <span>Sincos</span><span>Aramachay</span><span>Llacuari</span><span>Chacrampa</span><span>Challhuas</span>
+    <span>Sallahuachac</span><span>Cruz Pampa</span><span>Ipas</span><span>San Juan de Miraflores</span>
+    <span>Bellavista</span><span>Yuracancha</span>
+  </div>
+</div>
+
+<!-- ============ QUIÉN ES ============ -->
+<section class="bio" id="quien-es">
+  <div class="wrap bio-grid">
+    <div>
+      <!-- REEMPLAZAR por <img src="assets/img/edwin-perfil.jpg"> -->
+      <div class="ph-frame"><span>Foto de perfil / biografía (REEMPLAZAR)</span></div>
+    </div>
+    <div>
+      <p class="eyebrow">Quién es Edwin Lazo Camahuali</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem); color:var(--green);">Vecino de Sincos, comprometido con el desarrollo de cada anexo del distrito.</h2>
+      <p style="margin-top:16px; color:var(--ink-soft);">
+        Espacio para la biografía completa: trayectoria, formación y experiencia de gestión de Edwin Lazo Camahuali.
+        (REEMPLAZAR con el texto biográfico definitivo.)
+      </p>
+      <blockquote>"Un gobierno cercano, transparente y con resultados medibles para Sincos."</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROPUESTAS / PLAN DE GOBIERNO ============ -->
+<section class="plan" id="propuestas">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Plan de Gobierno 2027–2030</p>
+      <h2>Cuatro dimensiones, un mismo objetivo: Sincos.</h2>
+      <p>Cada dimensión reúne los problemas identificados, el objetivo estratégico, el indicador de seguimiento y la meta al 2030. Toca una dimensión para ver el detalle.</p>
+    </div>
+
+    <div class="dim-grid">
+
+      <!-- DIMENSIÓN 1: SOCIAL -->
+      <div class="dim-card open">
+        <div class="dim-head" onclick="toggleDim(this)">
+          <svg class="dim-icon" viewBox="0 0 40 40" fill="none" stroke="#E7C879" stroke-width="1.8"><circle cx="14" cy="14" r="5"/><circle cx="27" cy="16" r="4"/><path d="M4 32c1-6 6-9 10-9s9 3 10 9"/><path d="M22 25c3-2 8-1 10 5"/></svg>
+          <div><span class="num">DIMENSIÓN 01</span><h3>Social</h3></div>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="dim-body">
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Deficiente identificación y acceso de personas vulnerables a programas sociales.</p>
+            <h4>Fortalecer la inclusión social mediante la actualización permanente del padrón de beneficiarios.</h4>
+            <p>Indicador: porcentaje de beneficiarios empadronados y actualizados.</p>
+            <p class="meta">Meta 2030: 100% de personas vulnerables con registro actualizado.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Limitaciones en la calidad educativa y apoyo a las instituciones educativas.</p>
+            <h4>Mejorar infraestructura, equipamiento y apoyo pedagógico.</h4>
+            <p>Indicador: número de instituciones educativas beneficiadas.</p>
+            <p class="meta">Meta 2030: 100% de instituciones educativas atendidas.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Escasa promoción de actividades culturales y fortalecimiento de identidad local.</p>
+            <h4>Promover programas culturales, artísticos y de rescate de tradiciones.</h4>
+            <p>Indicador: número de actividades culturales realizadas por año.</p>
+            <p class="meta">Meta 2030: al menos 12 actividades culturales anuales.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Limitaciones en el acceso y calidad de los servicios de salud.</p>
+            <h4>Gestionar el fortalecimiento y mejoramiento de los servicios de salud.</h4>
+            <p>Indicador: número de establecimientos intervenidos.</p>
+            <p class="meta">Meta 2030: al menos 4 establecimientos de salud intervenidos.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Inadecuados e insuficientes sistemas de saneamiento en el distrito.</p>
+            <h4>Gestionar el financiamiento de obras de saneamiento.</h4>
+            <p>Indicador: número de obras ejecutadas.</p>
+            <p class="meta">Meta: saneamiento integral para Sincos, Chacrampa, Challhuas, Sallahuachac, Ipas y Cruz Pampa.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIMENSIÓN 2: ECONÓMICA -->
+      <div class="dim-card">
+        <div class="dim-head" onclick="toggleDim(this)">
+          <svg class="dim-icon" viewBox="0 0 40 40" fill="none" stroke="#E7C879" stroke-width="1.8"><path d="M4 30h32"/><path d="M8 30V18l10-8 10 8v12"/><path d="M16 30v-8h4v8"/></svg>
+          <div><span class="num">DIMENSIÓN 02</span><h3>Económica</h3></div>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="dim-body">
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Falta mejorar pistas y veredas.</p>
+            <h4>Mejorar el acceso a los distintos barrios del distrito.</h4>
+            <p>Indicador: porcentaje de pistas y veredas en malas condiciones.</p>
+            <p class="meta">Meta: 70% de accesibilidad en Aramachay, Llacuari, San Juan de Miraflores y Bellavista.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Limitado acceso a zonas agrícolas.</p>
+            <h4>Mejorar la conectividad rural mediante apertura y mantenimiento de vías.</h4>
+            <p>Indicador: kilómetros de vías mejoradas o aperturadas.</p>
+            <p class="meta">Meta: al menos 100 km de vías vecinales y agrícolas (San Juan de Miraflores–Sallahuachac, Chacampa, Cruz Pampa–Yuracancha–Llacuari, Yuracancha–Conchas, Cruz Pampa–San Juan de Miraflores, Sincos–Matas y Chuco, Aramachay).</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Limitada infraestructura para actividades deportivas y recreativas.</p>
+            <h4>Implementar y mejorar espacios deportivos para fomentar la integración social.</h4>
+            <p>Indicador: espacios deportivos intervenidos y nuevos.</p>
+            <p class="meta">Meta: 100% de infraestructura existente mejorada + 8 canchas con grass sintético (Sincos, Aramachay, Cruz Pampa, Llacuaripampa, Sallahuachac, Llacuari).</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Deficiencias y limitada distribución del agua para riego.</p>
+            <h4>Fortalecer la infraestructura de riego para mejorar la productividad agrícola.</h4>
+            <p>Indicador: sistemas de riego mejorados y construidos.</p>
+            <p class="meta">Meta: 5 sistemas mejorados (Challhuas, Sallahuachac, Aramachay, Sincos, San Juan de Miraflores) + 2 construidos (Yuracancha, Cuti Cuti).</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Limitado acceso a capacitaciones y tecnologías en los productores agropecuarios.</p>
+            <h4>Fortalecer las capacidades de los productores con talleres y tecnología.</h4>
+            <p>Indicador: asociaciones de productores fortalecidas y atendidas.</p>
+            <p class="meta">Meta: al menos 1 asociación agrícola/ganadera fortalecida por localidad.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIMENSIÓN 3: AMBIENTAL -->
+      <div class="dim-card">
+        <div class="dim-head" onclick="toggleDim(this)">
+          <svg class="dim-icon" viewBox="0 0 40 40" fill="none" stroke="#E7C879" stroke-width="1.8"><path d="M20 4C10 12 8 22 14 30c4-6 4-10 2-14 6 2 10 8 6 16 8-4 10-16 -2-28Z"/></svg>
+          <div><span class="num">DIMENSIÓN 03</span><h3>Ambiental</h3></div>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="dim-body">
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Manejo inadecuado de residuos sólidos.</p>
+            <h4>Implementar programas de educación ambiental y segregación de residuos.</h4>
+            <p>Indicador: familias capacitadas y plantas de tratamiento construidas.</p>
+            <p class="meta">Meta: 80% de familias capacitadas + 2 plantas de tratamiento de residuos sólidos.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Escasez de recursos hídricos en épocas de estiaje.</p>
+            <h4>Promover proyectos de siembra y cosecha de agua.</h4>
+            <p>Indicador: número de proyectos implementados.</p>
+            <p class="meta">Meta: al menos 3 proyectos de siembra y cosecha de agua.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Déficit de áreas forestadas.</p>
+            <h4>Impulsar programas de forestación y reforestación con especies nativas.</h4>
+            <p>Indicador: plantones instalados y sobrevivientes.</p>
+            <p class="meta">Meta: 100,000 plantones instalados en las quebradas del distrito.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Escasa producción familiar de alimentos saludables.</p>
+            <h4>Promover biohuertos familiares y escolares.</h4>
+            <p>Indicador: número de biohuertos implementados.</p>
+            <p class="meta">Meta: 300 biohuertos familiares y escolares.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIMENSIÓN 4: INSTITUCIONAL -->
+      <div class="dim-card">
+        <div class="dim-head" onclick="toggleDim(this)">
+          <svg class="dim-icon" viewBox="0 0 40 40" fill="none" stroke="#E7C879" stroke-width="1.8"><path d="M20 4 6 10v6c0 10 6 16 14 20 8-4 14-10 14-20v-6Z"/></svg>
+          <div><span class="num">DIMENSIÓN 04</span><h3>Institucional</h3></div>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+        <div class="dim-body">
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Insatisfacción ciudadana respecto a la atención municipal.</p>
+            <h4>Mejorar la calidad de atención y los servicios municipales.</h4>
+            <p>Indicador: nivel de satisfacción ciudadana.</p>
+            <p class="meta">Meta: satisfacción ciudadana superior al 85%.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Baja participación ciudadana en la gestión municipal.</p>
+            <h4>Fortalecer los mecanismos de participación ciudadana y presupuesto participativo.</h4>
+            <p>Indicador: talleres y audiencias públicas realizadas.</p>
+            <p class="meta">Meta: procesos participativos anuales y descentralizados en todos los anexos.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Limitaciones en seguridad ciudadana.</p>
+            <h4>Fortalecer el sistema de seguridad ciudadana y juntas vecinales.</h4>
+            <p>Indicador: juntas vecinales organizadas y operativas.</p>
+            <p class="meta">Meta: juntas vecinales activas en todos los sectores, integradas a plataformas tecnológicas.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Necesidad de actualización de instrumentos de gestión territorial.</p>
+            <h4>Actualizar y fortalecer los instrumentos de planificación y desarrollo territorial.</h4>
+            <p>Indicador: instrumentos de gestión actualizados.</p>
+            <p class="meta">Meta: Plan de Desarrollo Local Concertado y demás instrumentos actualizados.</p>
+          </div>
+          <div class="dim-item">
+            <span class="tag">Problema</span>
+            <p>Débil articulación entre municipalidad y organizaciones sociales.</p>
+            <h4>Fortalecer la participación vecinal y el control ciudadano.</h4>
+            <p>Indicador: organizaciones articuladas a la gestión municipal.</p>
+            <p class="meta">Meta: 100% de organizaciones sociales incorporadas a espacios de participación.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCALIDADES / MAPA ============ -->
+<section class="map-sec" id="localidades">
+  <div class="wrap map-grid">
+    <div>
+      <p class="eyebrow">Cobertura territorial</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);">Un plan pensado para cada anexo y centro poblado.</h2>
+      <p style="margin-top:14px; color:rgba(247,243,232,.75); margin-bottom:26px;">Las obras y programas de este plan de gobierno alcanzan a las siguientes localidades del distrito de Sincos:</p>
+      <ul class="loc-list">
+        <li>Sincos</li><li>Aramachay</li><li>Llacuari</li><li>Llacuaripampa</li>
+        <li>Chacrampa</li><li>Challhuas</li><li>Sallahuachac</li><li>Ipas</li>
+        <li>Cruz Pampa</li><li>San Juan de Miraflores</li><li>Bellavista</li><li>Yuracancha</li>
+      </ul>
+    </div>
+    <div>
+      <div class="map-embed">
+        <!-- REEMPLAZAR con el iframe real: Google Maps > Compartir > Insertar un mapa -->
+        <!-- <iframe src="https://www.google.com/maps/embed?..." loading="lazy"></iframe> -->
+        <span>Mapa interactivo del distrito de Sincos (REEMPLAZAR con embed de Google Maps)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MULTIMEDIA ============ -->
+<section class="media" id="multimedia">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Multimedia</p>
+      <h2>La campaña, en imágenes y video.</h2>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showTab(this,'fotos')">Fotos</button>
+      <button class="tab-btn" onclick="showTab(this,'videos')">Videos</button>
+    </div>
+
+    <div class="tab-panel active" id="fotos">
+      <div class="photo-grid">
+        <!-- REEMPLAZAR cada ph-frame por <img src="assets/img/foto-1.jpg" alt="..."> -->
+        <div class="ph-frame"><span>Foto 1</span></div>
+        <div class="ph-frame"><span>Foto 2</span></div>
+        <div class="ph-frame"><span>Foto 3</span></div>
+        <div class="ph-frame"><span>Foto 4</span></div>
+        <div class="ph-frame"><span>Foto 5</span></div>
+        <div class="ph-frame"><span>Foto 6</span></div>
+        <div class="ph-frame"><span>Foto 7</span></div>
+        <div class="ph-frame"><span>Foto 8</span></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="videos">
+      <div class="video-grid">
+        <!-- REEMPLAZAR VIDEO_ID por el ID real de YouTube -->
+        <div class="video-embed"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video de campaña" loading="lazy" allowfullscreen></iframe></div>
+        <div class="video-embed"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video de campaña" loading="lazy" allowfullscreen></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTOS ============ -->
+<section class="docs" id="documentos">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Documentos</p>
+      <h2>Descarga el plan de gobierno completo.</h2>
+    </div>
+    <div class="doc-list">
+      <div class="doc-item">
+        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/></svg>
+        <div>
+          <div class="doc-title">Plan de Gobierno 2027–2030 (resumen 4 dimensiones)</div>
+          <div class="doc-desc">Documento oficial presentado ante el JNE.</div>
+        </div>
+        <!-- REEMPLAZAR con la ruta real del PDF subido a /assets/docs/ -->
+        <a class="doc-dl" href="assets/docs/plan-gobierno-sincos.pdf" download>Descargar PDF</a>
+      </div>
+      <div class="doc-item">
+        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/></svg>
+        <div>
+          <div class="doc-title">Hoja de vida del candidato</div>
+          <div class="doc-desc">Trayectoria y declaración jurada.</div>
+        </div>
+        <a class="doc-dl" href="assets/docs/hoja-de-vida.pdf" download>Descargar PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="contact" id="contacto">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Contacto</p>
+      <h2>Escríbenos, tu voz construye este plan.</h2>
+      <!-- REEMPLAZAR action por tu endpoint de Formspree / Web3Forms -->
+      <form action="https://formspree.io/f/REEMPLAZAR" method="POST" style="margin-top:26px;">
+        <div>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+        </div>
+        <div>
+          <label for="correo">Correo o celular</label>
+          <input type="text" id="correo" name="contacto" placeholder="tu@correo.com o número" required>
+        </div>
+        <div>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos tu propuesta o consulta" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="justify-self:start;">Enviar mensaje</button>
+      </form>
+    </div>
+    <div class="contact-side">
+      <div class="contact-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg>
+        <div><h4>Correo</h4><p>contacto@edwinlcamahuali.com (REEMPLAZAR)</p></div>
+      </div>
+      <div class="contact-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21c0-5 4-9 9-9s9 4 9 9"/><circle cx="12" cy="7" r="4"/></svg>
+        <div><h4>Local de campaña</h4><p>Dirección referencial en Sincos (REEMPLAZAR)</p></div>
+      </div>
+      <div>
+        <h4 style="font-family:var(--font-body); font-size:.9rem; margin-bottom:12px;">Síguenos</h4>
+        <div class="social-row">
+          <!-- REEMPLAZAR con el enlace real a Facebook -->
+          <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg>
+          </a>
+          <!-- REEMPLAZAR número de WhatsApp -->
+          <a href="https://wa.me/51XXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5.2.5.8 1.8.8 2 .1.2.1.3 0 .5-.1.2-.1.3-.3.5-.1.2-.3.4-.4.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.9-.1 1.6Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div class="brand">Edwin Lazo Camahuali<br><small>Candidato a la Alcaldía de Sincos</small></div>
+    <ul class="foot-links">
+      <li><a href="#propuestas">Propuestas</a></li>
+      <li><a href="#localidades">Localidades</a></li>
+      <li><a href="#multimedia">Multimedia</a></li>
+      <li><a href="#documentos">Documentos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Edwin Lazo Camahuali — Todos los derechos reservados.</span>
+    <span>edwinlcamahuali.com (dominio en configuración)</span>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<!-- REEMPLAZAR número de WhatsApp -->
+<a href="https://wa.me/51XXXXXXXXX" target="_blank" rel="noopener" class="wa-float" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5.2.5.8 1.8.8 2 .1.2.1.3 0 .5-.1.2-.1.3-.3.5-.1.2-.3.4-.4.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.9-.1 1.6Z"/></svg>
+</a>
+
+<script>
+  // menú móvil
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // acordeón de dimensiones
+  function toggleDim(headEl){
+    const card = headEl.parentElement;
+    document.querySelectorAll('.dim-card').forEach(c => { if(c !== card) c.classList.remove('open'); });
+    card.classList.toggle('open');
+  }
+
+  // tabs multimedia
+  function showTab(btn, id){
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
